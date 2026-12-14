@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "stardust.mobility-pack-tweaks",
+  "name": "Mobility Pack Tweaks",
+  "version": "1.0.0",
+  "description": "Stationary reloads (Epoch, HMG, Medium Machine Gun...) work in mid-air again: during a jump pack's or hover pack's flight and while falling. The jump pack, hover pack and warp pack can be used while carrying a two-handed object (SEAF shells, explosive barrels, platinum bars...). From the Stardust Balance Patch.",
+  "gameplay": true,
+  "code": {
+    "dll": "mobility_pack_tweaks.dll",
+    "sdk": 20
+  }
+}
